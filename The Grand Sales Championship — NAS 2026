@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sales Dashboard</title>
+  <style>
+    body { font-family: Arial; text-align: center; }
+    h1 { color: #2c3e50; }
+    .card {
+      margin: 20px auto;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+      background: #f4f4f4;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🚀 Sales Dashboard</h1>
+
+<div class="card">
+  <h2>Team A</h2>
+  <p>Revenue: ₹1,20,000</p>
+</div>
+
+<div class="card">
+  <h2>Team B</h2>
+  <p>Revenue: ₹95,000</p>
+</div>
+
+</body>
+</html>
